@@ -1,0 +1,11 @@
+pandas
+numpy
+matplotlib
+seaborn
+scipy
+statsmodels
+jupyter
+ipykernel
+plotly
+pyarrow
+streamlit
