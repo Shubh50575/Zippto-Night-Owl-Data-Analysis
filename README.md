@@ -160,23 +160,28 @@ Further experiments should investigate targeted offers, minimum order values, an
 ## Project Structure
 
 ```text
-Dataset/
+Zippto-Night-Owl-Data-Analysis/
+│
+├── README.md
+├── requirements.txt
 │
 ├── dashboard/
 │   ├── app.py
+│   ├── dashboard_data.csv
 │   ├── dashboard_data.parquet
 │   └── requirements.txt
 │
-├── dataset/
-│   ├── orders.csv
-│   ├── customers.csv
-│   ├── stores.csv
-│   ├── riders.csv
-│   ├── experiment_assignment.csv
+├── datasets/
 │   ├── cost_rider_by_hour.csv
 │   ├── cost_sheet.json
+│   ├── customers.csv
+│   ├── experiment_assignment.csv
+│   ├── orders.csv
+│   ├── orders_cleaned.csv
 │   ├── questions.md
-│   └── README.md
+│   ├── README.md
+│   ├── riders.csv
+│   └── stores.csv
 │
 ├── notebooks/
 │   ├── 01_data_exploration.ipynb
@@ -185,16 +190,19 @@ Dataset/
 │
 ├── reports/
 │   ├── cfo_memo.pdf
+│   ├── M7_AI_Judgment.md
 │   └── zippto_analysis_report.pdf
 │
 ├── sql/
-│   ├── cleaning.sql
-│   └── business_questions.sql
+│   ├── business_questions.sql
+│   └── cleaning.sql
 │
-├── visuals/
-│
-├── README.md
-└── requirements.txt
+└── visuals/
+    ├── 01_dashboard_overview.png
+    ├── 02_orders_by_hour_band.png
+    ├── 03_city_analysis.png
+    ├── 04_experiment_analysis.png
+    └── 05_order_drilldown.png
 ```
 
 ## Technologies Used
